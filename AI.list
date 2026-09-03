@@ -1,7 +1,7 @@
 # 内容：ChatGPT
 # 数量：1条
 # Add gpt
-DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-KEYWORD,chatgpt
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,pay.openai.com
 DOMAIN-SUFFIX,chat.openai.com
